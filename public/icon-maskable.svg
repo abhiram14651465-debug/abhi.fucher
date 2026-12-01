@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="maskBgGrad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#9333EA" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <radialGradient id="maskTopGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 110) rotate(45) scale(360)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="maskSparkleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(376 142) scale(84)">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#FDE047" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="maskLetterGrad" x1="120" y1="168" x2="392" y2="356" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#F5F3FF" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <linearGradient id="maskStarGrad" x1="340" y1="106" x2="410" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#67E8F9" />
+      <stop offset="100%" stop-color="#FDE047" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed background for Android maskable safe-zone cropping -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#maskBgGrad)" />
+  <rect x="0" y="0" width="512" height="512" fill="url(#maskTopGlow)" />
+  <circle cx="376" cy="142" r="84" fill="url(#maskSparkleGlow)" />
+
+  <!-- Centered safe-zone (80% circle) AF monogram + sparkles -->
+  <g transform="translate(256 256) scale(0.76) translate(-256 -256)">
+    <g opacity="0.22" transform="translate(0, 10)">
+      <path
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="M108 370L168 160H212L272 370H224L211 320H169L156 370H108ZM175 280H205L190 212L175 280Z"
+        fill="#1E1B4B"
+      />
+      <path d="M292 160H404V204H340V246H388V288H340V370H292V160Z" fill="#1E1B4B" />
+    </g>
+
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M108 370L168 160H212L272 370H224L211 320H169L156 370H108ZM175 280H205L190 212L175 280Z"
+      fill="url(#maskLetterGrad)"
+    />
+    <path
+      d="M292 160H404V204H340V246H388V288H340V370H292V160Z"
+      fill="url(#maskLetterGrad)"
+    />
+
+    <path
+      d="M394 74C397 101 407 111 434 114C407 117 397 127 394 154C391 127 381 117 354 114C381 111 391 101 394 74Z"
+      fill="url(#maskStarGrad)"
+    />
+    <path
+      d="M428 148C430 160 434 164 446 166C434 168 430 172 428 184C426 172 422 168 410 166C422 164 426 160 428 148Z"
+      fill="#FFFFFF"
+      fill-opacity="0.92"
+    />
+    <path
+      d="M114 110C116 121 120 125 131 127C120 129 116 133 114 144C112 133 108 129 97 127C108 125 112 121 114 110Z"
+      fill="#A5F3FC"
+      fill-opacity="0.88"
+    />
+  </g>
+</svg>

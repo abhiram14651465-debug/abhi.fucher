@@ -1,0 +1,6 @@
+{
+  "name": "abhi.fucher — Your Independent AI Business Assistant",
+  "description": "Bilingual (Hindi & English) independent AI business assistant with localStorage persistence, task manager, grounded AI research, projects, knowledge library, explicit-consent memory, and privacy-first admin dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
